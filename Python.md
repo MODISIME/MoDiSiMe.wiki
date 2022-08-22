@@ -1,4 +1,3 @@
-# Python
 En este apartado vamos a ir subiendo todo lo que tenga que ver con la instalación, IDEs y programación de Python para lograr manejar las suficientes herramientas en orden cumplir con las asignaciones de la materia.
 
 
